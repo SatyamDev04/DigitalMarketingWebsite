@@ -1,0 +1,1 @@
+document.addEventListener(`DOMContentLoaded`,()=>{document.querySelectorAll(`[data-confirm]`).forEach(e=>{e.addEventListener(`click`,t=>{let n=e.getAttribute(`data-confirm`)||`Are you sure?`;window.confirm(n)||t.preventDefault()})})});
