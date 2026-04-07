@@ -63,6 +63,31 @@ onReady(() => {
     const cookieAccept = document.getElementById('cookieAccept');
     const cookieReject = document.getElementById('cookieReject');
     const cookieKey = 'nexusgrow_cookie_choice';
+    const gaMeasurementId = window.GA_MEASUREMENT_ID;
+
+    const loadGoogleAnalytics = () => {
+        if (!gaMeasurementId) {
+            return;
+        }
+
+        if (window.__nexusgrowGaLoaded) {
+            return;
+        }
+
+        window.__nexusgrowGaLoaded = true;
+
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = window.gtag || function gtag() { window.dataLayer.push(arguments); };
+
+        const script = document.createElement('script');
+        script.async = true;
+        script.src = `https://www.googletagmanager.com/gtag/js?id=${gaMeasurementId}`;
+        document.head.appendChild(script);
+
+        // These calls are queued into `dataLayer` until the gtag library is ready.
+        window.gtag('js', new Date());
+        window.gtag('config', gaMeasurementId);
+    };
 
     const hideCookieBanner = () => {
         if (cookieBanner) {
@@ -70,8 +95,19 @@ onReady(() => {
         }
     };
 
+    // If a user previously allowed analytics, load GA immediately (even if the banner is absent).
+    let existingChoice = null;
+    try {
+        existingChoice = window.localStorage.getItem(cookieKey);
+    } catch (e) {
+        existingChoice = null;
+    }
+
+    if (existingChoice === 'all') {
+        loadGoogleAnalytics();
+    }
+
     if (cookieBanner) {
-        const existingChoice = window.localStorage.getItem(cookieKey);
         if (existingChoice) {
             hideCookieBanner();
         }
@@ -79,6 +115,7 @@ onReady(() => {
         cookieAccept?.addEventListener('click', () => {
             window.localStorage.setItem(cookieKey, 'all');
             hideCookieBanner();
+            loadGoogleAnalytics();
         });
 
         cookieReject?.addEventListener('click', () => {

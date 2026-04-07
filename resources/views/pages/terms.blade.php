@@ -3,7 +3,7 @@
 <section class="page-hero"><div class="container"><h1>Terms &amp; Conditions</h1><p>Last updated: 1 January 2025</p></div></section>
 <section class="section policy-section"><div class="container"><div class="policy-content">
 
-<p>These Terms and Conditions ("Terms") govern your use of the website operated by <strong>NexusGrow Digital Pvt. Ltd.</strong> ("NexusGrow", "Company", "we", "us") and the services we provide. By accessing our website or engaging our services, you agree to these Terms.</p>
+<p>These Terms and Conditions ("Terms") govern your use of the website and the services provided by NexusGrow ("Company", "we", "us"). By accessing our website or engaging our services, you agree to these Terms.</p>
 
 <h2>1. Services</h2>
 <p>NexusGrow provides digital marketing services including but not limited to search engine optimisation (SEO), pay-per-click advertising (PPC), social media marketing, content marketing, email marketing, and web design. Specific services, deliverables, timelines, and fees are outlined in individual service agreements or statements of work.</p>
@@ -12,7 +12,7 @@
 <p>By using our website or services, you confirm that you are at least 18 years of age, have the legal capacity to enter into binding contracts, and are not prohibited from using our services under applicable law.</p>
 
 <h2>3. Intellectual Property</h2>
-<p>All content on this website — including text, graphics, logos, and software — is the property of NexusGrow Digital Pvt. Ltd. or its content licensors, and is protected by applicable intellectual property laws. You may not reproduce, distribute, or create derivative works without our express written permission.</p>
+<p>All content on this website — including text, graphics, logos, and software — is the property of the Company or its content licensors, and is protected by applicable intellectual property laws. You may not reproduce, distribute, or create derivative works without our express written permission.</p>
 <p>Creative assets produced for clients under a service agreement become client property upon full payment of all fees, unless otherwise specified in the written agreement.</p>
 
 <h2>4. Client Responsibilities</h2>
@@ -37,16 +37,18 @@
 <p>Either party may terminate ongoing service engagements with 30 days' written notice. Clients are responsible for payment of fees for work completed up to the termination date. See our <a href="{{ route('page.cancellation') }}">Cancellation Policy</a>.</p>
 
 <h2>11. Governing Law</h2>
-<p>These Terms are governed by the laws of India. Any dispute shall be subject to the exclusive jurisdiction of the courts of Gurugram, Haryana, India.</p>
+<p>These Terms are governed by the laws of India. Any dispute shall be subject to the exclusive jurisdiction of the courts of Delhi, India.</p>
 
 <h2>12. Changes to Terms</h2>
 <p>We may update these Terms from time to time. Continued use of our website or services after changes are posted constitutes acceptance of the revised Terms.</p>
 
 <h2>13. Contact</h2>
 <p>For queries regarding these Terms, contact us at:<br>
-<strong>NexusGrow Digital Pvt. Ltd.</strong><br>
-Level 12, Cyber Hub, DLF Cyber City, Gurugram, Haryana 122002, India<br>
-Email: <a href="mailto:legal@nexusgrow.com">legal@nexusgrow.com</a></p>
+<strong>SHREE SHYAM ENTERPRISES</strong> (Proprietorship)<br>
+Legal Name: MEHAK GUPTA<br>
+GSTIN: 07EIAPG1475H1ZF<br>
+FIRST FLOOR, KH NO-615/3, 1/4 FIRST FLOOR KH NO-615/3, SABHAPUR, Saba Pur Delhi, New Delhi, Shahdara, Delhi, 110094<br>
+Email: <a href="mailto:info@printshreeshyam.online">info@printshreeshyam.online</a></p>
 
 </div></div></section>
 @endsection

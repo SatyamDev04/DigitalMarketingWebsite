@@ -629,6 +629,7 @@ p {
 .post-meta,
 .footer-contact-info p,
 .disclaimer-note,
+.footer-note,
 .copyright,
 .case-disclaimer,
 .form-disclaimer,
@@ -828,6 +829,13 @@ textarea::placeholder {
 
 .footer-bottom-inner {
     justify-content: space-between;
+}
+
+.footer-note {
+    font-size: 0.82rem;
+    color: var(--muted);
+    margin-top: 0.5rem;
+    opacity: 0.85;
 }
 
 .policy-table,

@@ -47,7 +47,7 @@
 <p>We may update this Cookie Policy from time to time. Check this page periodically for the latest version.</p>
 
 <h2>5. Contact</h2>
-<p>Email: <a href="mailto:privacy@nexusgrow.com">privacy@nexusgrow.com</a></p>
+<p>Email: <a href="mailto:info@printshreeshyam.online">info@printshreeshyam.online</a></p>
 
 </div></div></section>
 @endsection

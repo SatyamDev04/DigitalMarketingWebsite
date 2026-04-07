@@ -67,7 +67,7 @@ body { font-family: 'DM Sans', Arial, sans-serif; background: #f4f4f4; margin: 0
         <a href="{{ route('admin.leads') }}" class="btn">View in Admin Panel</a>
     </div>
     <div class="email-footer">
-        NexusGrow Digital Pvt. Ltd. · Level 12, Cyber Hub, Gurugram, Haryana 122002
+        SHREE SHYAM ENTERPRISES (Proprietorship) · GSTIN: 07EIAPG1475H1ZF · Delhi 110094
     </div>
 </div>
 </body>

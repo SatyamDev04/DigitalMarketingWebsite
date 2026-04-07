@@ -16,8 +16,8 @@ class HomeController extends Controller
             ->get();
 
         $seo = [
-            'title'       => 'NexusGrow Digital — Data-Driven Digital Marketing Agency',
-            'description' => 'NexusGrow Digital is a full-service digital marketing agency in Gurugram, India. We deliver measurable results through SEO, PPC, social media, and content marketing. Contact us for a free strategy call.',
+            'title'       => 'NexusGrow Digital — Marketing & Development Agency',
+            'description' => 'NexusGrow Digital is a full-service digital marketing and development agency in Gurugram, India. We deliver measurable results through SEO, PPC, social media, web development, mobile apps, and AI solutions. Contact us for a free strategy call.',
             'keywords'    => 'digital marketing agency India, SEO services, Google Ads management, social media marketing, PPC agency Gurugram',
         ];
 

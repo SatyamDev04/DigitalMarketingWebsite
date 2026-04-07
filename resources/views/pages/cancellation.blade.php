@@ -6,10 +6,10 @@
 <p>This Cancellation Policy applies to all ongoing service engagements with <strong>NexusGrow Digital Pvt. Ltd.</strong></p>
 
 <h2>1. Cancellation Notice Period</h2>
-<p>Clients wishing to cancel ongoing monthly retainer services are required to provide <strong>30 days' written notice</strong> via email to their account manager or to <a href="mailto:info@nexusgrow.com">info@nexusgrow.com</a>. Work will continue during the notice period and you will be invoiced for the final month as normal.</p>
+<p>Clients wishing to cancel ongoing monthly retainer services are required to provide <strong>30 days' written notice</strong> via email to their account manager or to <a href="mailto:info@printshreeshyam.online">info@printshreeshyam.online</a>. Work will continue during the notice period and you will be invoiced for the final month as normal.</p>
 
 <h2>2. How to Cancel</h2>
-<p>Send a cancellation request in writing to <a href="mailto:info@nexusgrow.com">info@nexusgrow.com</a> stating:</p>
+<p>Send a cancellation request in writing to <a href="mailto:info@printshreeshyam.online">info@printshreeshyam.online</a> stating:</p>
 <ul>
 <li>Your company name and account details</li>
 <li>The services you wish to cancel</li>
@@ -36,7 +36,7 @@
 <p>NexusGrow reserves the right to cancel services with 14 days' notice in cases of: non-payment, violation of our Terms & Conditions, or circumstances that make it impossible to continue providing service.</p>
 
 <h2>7. Contact</h2>
-<p>Email: <a href="mailto:info@nexusgrow.com">info@nexusgrow.com</a><br>Phone: +91-11-4567-8900</p>
+<p>Email: <a href="mailto:info@printshreeshyam.online">info@printshreeshyam.online</a><br>Phone: +91 9891187955</p>
 
 </div></div></section>
 @endsection

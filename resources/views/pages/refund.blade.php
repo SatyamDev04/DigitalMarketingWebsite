@@ -19,7 +19,7 @@
 <p>Ad spend paid directly to platforms (Google, Meta, etc.) is subject to each platform's own refund policies. NexusGrow management fees are separate from ad spend and are subject to this policy.</p>
 
 <h2>5. How to Request a Refund</h2>
-<p>To request a refund, email <a href="mailto:billing@nexusgrow.com">billing@nexusgrow.com</a> with your company name, invoice number, and reason for the request. We will acknowledge within 2 business days and provide a resolution within 10 business days.</p>
+<p>To request a refund, email <a href="mailto:info@printshreeshyam.online">info@printshreeshyam.online</a> with your company name, invoice number, and reason for the request. We will acknowledge within 2 business days and provide a resolution within 10 business days.</p>
 
 <h2>6. Refund Method</h2>
 <p>Approved refunds will be processed to the original payment method within 7–14 business days of approval.</p>
@@ -28,8 +28,8 @@
 <p>If you are dissatisfied with our service and believe a refund is warranted, we encourage you to first contact your account manager to discuss the issue. Most service concerns can be resolved through direct communication.</p>
 
 <h2>8. Contact</h2>
-<p>Email: <a href="mailto:billing@nexusgrow.com">billing@nexusgrow.com</a><br>
-Phone: +91-11-4567-8900</p>
+<p>Email: <a href="mailto:info@printshreeshyam.online">info@printshreeshyam.online</a><br>
+Phone: +91 9891187955</p>
 
 </div></div></section>
 @endsection

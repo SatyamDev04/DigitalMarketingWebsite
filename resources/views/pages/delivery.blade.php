@@ -47,7 +47,7 @@
 <p>Significant changes to the scope of services require a written amendment to the service agreement. Minor tactical changes within the agreed scope can be actioned upon written request to your account manager.</p>
 
 <h2>8. Contact</h2>
-<p>Email: <a href="mailto:info@nexusgrow.com">info@nexusgrow.com</a><br>Phone: +91-11-4567-8900</p>
+<p>Email: <a href="mailto:info@printshreeshyam.online">info@printshreeshyam.online</a><br>Phone: +91 9891187955</p>
 
 </div></div></section>
 @endsection

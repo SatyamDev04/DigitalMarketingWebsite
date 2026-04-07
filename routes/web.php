@@ -4,6 +4,7 @@ use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\HomeController;
 use App\Http\Controllers\PageController;
 use App\Http\Controllers\ContactController;
+use App\Http\Controllers\NewsletterController;
 use App\Http\Controllers\BlogController;
 use App\Http\Controllers\AdminController;
 
@@ -33,6 +34,9 @@ Route::prefix('')->name('page.')->group(function () {
 // Contact
 Route::get('/contact',    [ContactController::class, 'show'])->name('contact');
 Route::post('/contact',   [ContactController::class, 'store'])->name('contact.store');
+
+// Newsletter
+Route::post('/newsletter/subscribe', [NewsletterController::class, 'subscribe'])->name('newsletter.subscribe');
 
 // Blog
 Route::prefix('blog')->name('blog.')->group(function () {

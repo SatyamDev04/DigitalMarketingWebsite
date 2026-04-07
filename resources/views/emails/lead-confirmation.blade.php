@@ -50,8 +50,8 @@ body { font-family: Arial, sans-serif; background: #f4f4f4; margin: 0; padding: 
 
         <p style="margin-top:32px;">If you have any urgent questions, you can reach us at:</p>
         <ul>
-            <li>📧 <a href="mailto:info@nexusgrow.com">info@nexusgrow.com</a></li>
-            <li>📞 <a href="tel:+911145678900">+91-11-4567-8900</a></li>
+            <li>📧 <a href="mailto:info@printshreeshyam.online">info@printshreeshyam.online</a></li>
+            <li>📞 <a href="tel:+919891187955">+91 9891187955</a></li>
         </ul>
 
         <p>Best regards,<br><strong>The NexusGrow Digital Team</strong></p>
@@ -63,7 +63,8 @@ body { font-family: Arial, sans-serif; background: #f4f4f4; margin: 0; padding: 
         </p>
     </div>
     <div class="footer">
-        NexusGrow Digital Pvt. Ltd. · Level 12, Cyber Hub, DLF Cyber City, Gurugram, Haryana 122002, India<br>
+        SHREE SHYAM ENTERPRISES (Proprietorship) · GSTIN: 07EIAPG1475H1ZF<br>
+        FIRST FLOOR, KH NO-615/3, 1/4 FIRST FLOOR KH NO-615/3, SABHAPUR, Saba Pur Delhi, New Delhi, Shahdara, Delhi, 110094<br>
         <a href="{{ route('page.privacy') }}">Privacy Policy</a> ·
         <a href="{{ route('page.terms') }}">Terms & Conditions</a>
     </div>

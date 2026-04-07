@@ -8,17 +8,11 @@
                         <span class="logo-mark">N</span>
                         <span class="logo-text">Nexus<em>Grow</em></span>
                     </a>
-                    <p class="footer-tagline">A results-driven digital marketing agency helping businesses grow through transparent, data-backed strategies.</p>
+                    <p class="footer-tagline">A Delhi-based digital marketing and development agency helping businesses grow through transparent, data-backed strategies.</p>
                     <div class="footer-contact-info">
-                        <p><i class="fas fa-map-marker-alt"></i> Level 12, Cyber Hub, DLF Cyber City,<br>&nbsp;&nbsp;&nbsp;&nbsp;Gurugram, Haryana 122002, India</p>
-                        <p><i class="fas fa-phone"></i> <a href="tel:+911145678900">+91-11-4567-8900</a></p>
-                        <p><i class="fas fa-envelope"></i> <a href="mailto:info@nexusgrow.com">info@nexusgrow.com</a></p>
-                    </div>
-                    <div class="social-links">
-                        <a href="#" aria-label="LinkedIn" rel="noopener"><i class="fab fa-linkedin-in"></i></a>
-                        <a href="#" aria-label="Twitter/X" rel="noopener"><i class="fab fa-x-twitter"></i></a>
-                        <a href="#" aria-label="Instagram" rel="noopener"><i class="fab fa-instagram"></i></a>
-                        <a href="#" aria-label="Facebook" rel="noopener"><i class="fab fa-facebook-f"></i></a>
+                        <p><i class="fas fa-map-marker-alt"></i> FIRST FLOOR, KH NO-615/3, 1/4 FIRST FLOOR KH NO-615/3,<br>&nbsp;&nbsp;&nbsp;&nbsp;SABHAPUR, Saba Pur Delhi, New Delhi, Shahdara, Delhi, 110094</p>
+                        <p><i class="fas fa-phone"></i> <a href="tel:+919891187955">+91 9891187955</a></p>
+                        <p><i class="fas fa-envelope"></i> <a href="mailto:info@printshreeshyam.online">info@printshreeshyam.online</a></p>
                     </div>
                 </div>
 
@@ -32,6 +26,8 @@
                         <li><a href="{{ route('page.services') }}#content">Content Marketing</a></li>
                         <li><a href="{{ route('page.services') }}#email">Email Marketing</a></li>
                         <li><a href="{{ route('page.services') }}#web">Web Design & Development</a></li>
+                        <li><a href="{{ route('page.services') }}#apps">iOS & Android App Development</a></li>
+                        <li><a href="{{ route('page.services') }}#ai">AI Solutions & Automation</a></li>
                     </ul>
                 </div>
 
@@ -68,11 +64,14 @@
         <div class="container">
             <div class="footer-bottom-inner">
                 <p class="copyright">
-                    &copy; {{ date('Y') }} NexusGrow Digital Pvt. Ltd. All rights reserved. | CIN: U74999HR2020PTC000001
+                    &copy; {{ date('Y') }} NexusGrow Digital. All rights reserved. | GSTIN: 07EIAPG1475H1ZF
                 </p>
                 <p class="disclaimer-note">
                     <i class="fas fa-info-circle"></i>
                     Results from digital marketing vary by industry, competition, budget, and execution. Past performance does not guarantee future results.
+                </p>
+                <p class="footer-note">
+                    Business details, policies, and service terms are available in the footer and on the contact page.
                 </p>
             </div>
         </div>

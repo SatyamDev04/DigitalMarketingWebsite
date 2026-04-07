@@ -17,6 +17,12 @@
             <div class="contact-form-wrap" data-aos="fade-right">
                 <h2>Get a Free Strategy Consultation</h2>
                 <p class="contact-intro">Fill in the form below and a member of our team will be in touch within 1 business day. All information is kept strictly confidential.</p>
+                <p class="contact-intro">
+                    We use these details only to respond to your enquiry and, if you opt in, to follow up about our services.
+                    You can review our <a href="{{ route('page.privacy') }}">Privacy Policy</a>,
+                    <a href="{{ route('page.terms') }}">Terms</a>, and
+                    <a href="{{ route('page.cancellation') }}">Cancellation Policy</a> at any time.
+                </p>
 
                 @if(session('success'))
                     <div class="alert alert-success">
@@ -74,13 +80,15 @@
                                 <option value="Content" {{ old('service') == 'Content' ? 'selected' : '' }}>Content Marketing</option>
                                 <option value="Email" {{ old('service') == 'Email' ? 'selected' : '' }}>Email Marketing</option>
                                 <option value="Web Design" {{ old('service') == 'Web Design' ? 'selected' : '' }}>Web Design & Development</option>
+                                <option value="Mobile App Development" {{ old('service') == 'Mobile App Development' ? 'selected' : '' }}>iOS & Android App Development</option>
+                                <option value="AI Solutions" {{ old('service') == 'AI Solutions' ? 'selected' : '' }}>AI Solutions & Automation</option>
                                 <option value="Full Service" {{ old('service') == 'Full Service' ? 'selected' : '' }}>Full Service / Not Sure Yet</option>
                             </select>
                         </div>
                     </div>
 
                     <div class="form-group">
-                        <label for="budget">Monthly Marketing Budget</label>
+                        <label for="budget">Monthly Marketing Budget <span class="optional">(Optional)</span></label>
                         <select id="budget" name="budget">
                             <option value="">— Select budget range —</option>
                             <option value="Under ₹25,000">Under ₹25,000/month</option>
@@ -127,26 +135,27 @@
             <div class="contact-info-wrap" data-aos="fade-left">
                 <div class="contact-info-card">
                     <h3>Our Contact Details</h3>
+                    <p class="contact-intro">NexusGrow Digital is a Delhi-based digital marketing and development agency. Our business information is listed below so you can verify who you are contacting before you submit a form.</p>
                     <ul class="contact-details">
                         <li>
                             <i class="fas fa-map-marker-alt"></i>
                             <div>
                                 <strong>Office Address</strong>
-                                <span>Level 12, Cyber Hub, DLF Cyber City,<br>Gurugram, Haryana 122002, India</span>
+                                <span>FIRST FLOOR, KH NO-615/3, 1/4 FIRST FLOOR KH NO-615/3,<br>SABHAPUR, Saba Pur Delhi, New Delhi, Shahdara, Delhi, 110094</span>
                             </div>
                         </li>
                         <li>
                             <i class="fas fa-phone"></i>
                             <div>
                                 <strong>Phone</strong>
-                                <span><a href="tel:+911145678900">+91-11-4567-8900</a></span>
+                                <span><a href="tel:+919891187955">+91 9891187955</a></span>
                             </div>
                         </li>
                         <li>
                             <i class="fas fa-envelope"></i>
                             <div>
                                 <strong>Email</strong>
-                                <span><a href="mailto:info@nexusgrow.com">info@nexusgrow.com</a></span>
+                                <span><a href="mailto:info@printshreeshyam.online">info@printshreeshyam.online</a></span>
                             </div>
                         </li>
                         <li>
@@ -157,11 +166,6 @@
                             </div>
                         </li>
                     </ul>
-                    <div class="contact-social">
-                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                        <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
-                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-                    </div>
                 </div>
 
                 <div class="contact-whatsapp-card">
@@ -170,7 +174,7 @@
                         <strong>Prefer WhatsApp?</strong>
                         <p>Chat with us directly for quick queries.</p>
                     </div>
-                    <a href="https://wa.me/919999999999" target="_blank" rel="noopener" class="btn btn-whatsapp">
+                    <a href="https://wa.me/919891187955" target="_blank" rel="noopener" class="btn btn-whatsapp">
                         Open WhatsApp
                     </a>
                 </div>

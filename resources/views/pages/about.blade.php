@@ -5,7 +5,7 @@
 <section class="page-hero">
     <div class="container">
         <h1 data-aos="fade-up">About NexusGrow Digital</h1>
-        <p data-aos="fade-up" data-aos-delay="100">A transparent digital marketing agency built on honesty, craft, and measurable results.</p>
+        <p data-aos="fade-up" data-aos-delay="100">A transparent digital marketing and development agency built on honesty, craft, and measurable results.</p>
     </div>
 </section>
 
@@ -14,10 +14,10 @@
         <div class="about-intro-grid">
             <div data-aos="fade-right">
                 <span class="section-label">Our Story</span>
-                <h2>We Started Because We Were Tired of Vague Marketing Promises</h2>
-                <p>NexusGrow Digital was founded in 2016 by a team of digital marketers who had seen too many businesses waste money on agencies that couldn't explain what they were doing or show the results it was producing.</p>
+                <h2>We Started Because We Were Tired of Vague Marketing and Development Promises</h2>
+                <p>NexusGrow Digital was founded in 2016 by a team of digital marketers and builders who had seen too many businesses waste money on agencies that couldn't explain what they were doing or show the results it was producing.</p>
                 <p>We built NexusGrow on three pillars: <strong>transparency</strong> (we show you everything), <strong>accountability</strong> (we own our performance), and <strong>honesty</strong> (we tell you what's realistic, not what's convenient).</p>
-                <p>Today, we work with over 150 businesses across India and internationally — from early-stage startups to established enterprises — helping them build sustainable digital channels that grow their business.</p>
+                <p>Today, we work with businesses across India and internationally — from early-stage startups to established enterprises — helping them build sustainable digital channels, websites, apps, and AI workflows that grow their business.</p>
             </div>
             <div class="about-values-grid" data-aos="fade-left">
                 @php $vals = [['icon'=>'fas fa-eye','label'=>'Transparency'],['icon'=>'fas fa-scale-balanced','label'=>'Accountability'],['icon'=>'fas fa-heart','label'=>'Honesty'],['icon'=>'fas fa-graduation-cap','label'=>'Expertise'],['icon'=>'fas fa-handshake','label'=>'Partnership'],['icon'=>'fas fa-chart-bar','label'=>'Results']] @endphp
@@ -38,10 +38,10 @@
         <div class="team-grid">
             @php
             $team = [
-                ['name'=>'Arjun Malhotra','role'=>'Founder & CEO','bio'=>'12 years in digital marketing. Former head of performance at a leading Delhi agency. Obsessed with attribution and honest reporting.','initials'=>'AM'],
-                ['name'=>'Deepika Rao','role'=>'Head of SEO','bio'=>'Ex-Google. 9 years building organic search programmes for e-commerce and SaaS businesses across India and Southeast Asia.','initials'=>'DR'],
-                ['name'=>'Sameer Khan','role'=>'Head of Paid Media','bio'=>'Certified Google Ads & Meta specialist. Managed over ₹40 crore in ad spend. Believes every rupee should be accounted for.','initials'=>'SK'],
-                ['name'=>'Preethi Nambiar','role'=>'Content Strategy Lead','bio'=>'Former journalist turned content strategist. Specialises in content that ranks, converts, and genuinely helps the reader.','initials'=>'PN'],
+                ['name'=>'danial corner','role'=>'Founder & CEO','bio'=>'12 years in digital marketing. Former head of performance at a leading Delhi agency. Obsessed with attribution, measurement, and honest reporting.','initials'=>'DC'],
+                ['name'=>'Peter thoms','role'=>'Head of SEO','bio'=>'Ex-Google. 9 years building organic search programmes for e-commerce and SaaS businesses across India and Southeast Asia.','initials'=>'PT'],
+                ['name'=>'pack jhonshon','role'=>'Head of Paid Media','bio'=>'Certified Google Ads & Meta specialist. Managed over ₹40 crore in ad spend. Believes every rupee should be accounted for.','initials'=>'PJ'],
+                ['name'=>'monica jhonshon','role'=>'Content Strategy Lead','bio'=>'Former journalist turned content strategist. Builds content that ranks, converts, and genuinely helps readers make better decisions.','initials'=>'MJ'],
             ];
             @endphp
             @foreach($team as $i => $member)

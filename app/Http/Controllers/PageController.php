@@ -9,8 +9,8 @@ class PageController extends Controller
     public function about()
     {
         $seo = [
-            'title'       => 'About Us — NexusGrow Digital Marketing Agency',
-            'description' => 'Learn about NexusGrow Digital, our team, our values, and our approach to transparent, results-oriented digital marketing services.',
+            'title'       => 'About Us — NexusGrow Digital Marketing & Development Agency',
+            'description' => 'Learn about NexusGrow Digital, our team, our values, and our approach to transparent, results-oriented digital marketing and development services.',
         ];
         return view('pages.about', compact('seo'));
     }
@@ -18,8 +18,8 @@ class PageController extends Controller
     public function services()
     {
         $seo = [
-            'title'       => 'Our Services — SEO, PPC, Social Media & More | NexusGrow Digital',
-            'description' => 'Explore our digital marketing services: SEO, Google Ads (PPC), Social Media Marketing, Content Marketing, Email Marketing, and Web Design.',
+            'title'       => 'Our Services — SEO, PPC, Apps, AI & More | NexusGrow Digital',
+            'description' => 'Explore our services: SEO, Google Ads (PPC), Social Media Marketing, Content Marketing, Email Marketing, Web Design, iOS & Android App Development, and AI-powered solutions.',
         ];
         return view('pages.services', compact('seo'));
     }

@@ -55,7 +55,7 @@
     @include('partials.footer')
 
     {{-- WhatsApp Float Button --}}
-    <a href="https://wa.me/919999999999?text=Hi%2C%20I%27m%20interested%20in%20your%20digital%20marketing%20services."
+    <a href="https://wa.me/919891187955?text=Hi%2C%20I%27m%20interested%20in%20your%20services."
        class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
         <i class="fab fa-whatsapp"></i>
     </a>
@@ -68,15 +68,11 @@
     {{-- Scripts --}}
     <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
 
-    {{-- Google Analytics (replace GA_MEASUREMENT_ID in .env) --}}
+    {{-- Google Analytics measurement id (loaded only after cookie consent) --}}
     @if(config('app.ga_measurement_id'))
-    <script async src="https://www.googletagmanager.com/gtag/js?id={{ config('app.ga_measurement_id') }}"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', '{{ config("app.ga_measurement_id") }}');
-    </script>
+        <script>
+            window.GA_MEASUREMENT_ID = @json(config('app.ga_measurement_id'));
+        </script>
     @endif
 
     @stack('scripts')

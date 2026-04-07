@@ -9,11 +9,12 @@
 </div>
 
 <h2>1. Company Identity</h2>
-<p><strong>NexusGrow Digital Pvt. Ltd.</strong><br>
-Level 12, Cyber Hub, DLF Cyber City, Gurugram, Haryana 122002, India<br>
-CIN: U74999HR2020PTC000001<br>
-Email: <a href="mailto:privacy@nexusgrow.com">privacy@nexusgrow.com</a><br>
-Phone: +91-11-4567-8900</p>
+<p><strong>SHREE SHYAM ENTERPRISES</strong> (Proprietorship)<br>
+Legal Name: MEHAK GUPTA<br>
+GSTIN: 07EIAPG1475H1ZF<br>
+FIRST FLOOR, KH NO-615/3, 1/4 FIRST FLOOR KH NO-615/3, SABHAPUR, Saba Pur Delhi, New Delhi, Shahdara, Delhi, 110094<br>
+Email: <a href="mailto:info@printshreeshyam.online">info@printshreeshyam.online</a><br>
+Phone: +91 9891187955</p>
 
 <h2>2. Information We Collect</h2>
 <h3>2.1 Information You Provide Directly</h3>
@@ -50,7 +51,7 @@ Phone: +91-11-4567-8900</p>
 </ul>
 
 <h2>5. Data Retention</h2>
-<p>We retain personal data for as long as necessary to fulfil the purposes described above, or as required by law. Lead data is retained for 36 months unless you request deletion. You may request deletion of your data at any time by emailing <a href="mailto:privacy@nexusgrow.com">privacy@nexusgrow.com</a>.</p>
+<p>We retain personal data for as long as necessary to fulfil the purposes described above, or as required by law. Lead data is retained for 36 months unless you request deletion. You may request deletion of your data at any time by emailing <a href="mailto:info@printshreeshyam.online">info@printshreeshyam.online</a>.</p>
 
 <h2>6. Data Sharing</h2>
 <p>We may share your data with the following categories of service providers, solely for the purpose of delivering our services:</p>
@@ -74,7 +75,7 @@ Phone: +91-11-4567-8900</p>
 <li>Withdraw consent at any time</li>
 <li>Lodge a complaint with the relevant data protection authority</li>
 </ul>
-<p>To exercise any right, email <a href="mailto:privacy@nexusgrow.com">privacy@nexusgrow.com</a>. We will respond within 30 days.</p>
+<p>To exercise any right, email <a href="mailto:info@printshreeshyam.online">info@printshreeshyam.online</a>. We will respond within 30 days.</p>
 
 <h2>9. Security</h2>
 <p>We implement industry-standard security measures including HTTPS encryption, secure server infrastructure, access controls, and regular security audits. However, no transmission over the internet is 100% secure, and we cannot guarantee absolute security.</p>
@@ -90,9 +91,9 @@ Phone: +91-11-4567-8900</p>
 
 <h2>13. Contact</h2>
 <p>For any privacy-related questions, please contact:<br>
-<strong>Data Privacy Officer, NexusGrow Digital Pvt. Ltd.</strong><br>
-Email: <a href="mailto:privacy@nexusgrow.com">privacy@nexusgrow.com</a><br>
-Post: Level 12, Cyber Hub, DLF Cyber City, Gurugram, Haryana 122002, India</p>
+<strong>Data Privacy Officer, SHREE SHYAM ENTERPRISES</strong><br>
+Email: <a href="mailto:info@printshreeshyam.online">info@printshreeshyam.online</a><br>
+Post: FIRST FLOOR, KH NO-615/3, 1/4 FIRST FLOOR KH NO-615/3, SABHAPUR, Saba Pur Delhi, New Delhi, Shahdara, Delhi, 110094</p>
 
 </div></div></section>
 @endsection

@@ -16,13 +16,14 @@
             </div>
 
             <h1 class="hero-headline" data-aos="fade-up" data-aos-delay="100">
-                Digital Marketing That<br>
+                Digital Marketing & Development That<br>
                 <span class="gradient-text">Moves the Needle</span>
             </h1>
 
             <p class="hero-sub" data-aos="fade-up" data-aos-delay="200">
                 NexusGrow Digital is a full-service agency helping Indian and global businesses grow through
-                SEO, Google Ads, social media, and content marketing — with clear reporting and no vague promises.
+                SEO, Google Ads, social media, content marketing, app development, and AI-powered solutions —
+                with clear reporting and no vague promises.
             </p>
 
             <div class="hero-actions" data-aos="fade-up" data-aos-delay="300">
@@ -36,46 +37,25 @@
 
             <div class="hero-stats" data-aos="fade-up" data-aos-delay="400">
                 <div class="stat-item">
-                    <strong>150+</strong>
-                    <span>Clients Served</span>
+                    <strong>Delhi</strong>
+                    <span>Based in India</span>
                 </div>
                 <div class="stat-divider"></div>
                 <div class="stat-item">
-                    <strong>8+ yrs</strong>
-                    <span>Industry Experience</span>
+                    <strong>No</strong>
+                    <span>Lock-in Contracts</span>
                 </div>
                 <div class="stat-divider"></div>
                 <div class="stat-item">
-                    <strong>₹40Cr+</strong>
-                    <span>Ad Spend Managed</span>
+                    <strong>1-Day</strong>
+                    <span>Response Target</span>
                 </div>
                 <div class="stat-divider"></div>
                 <div class="stat-item">
-                    <strong>4.8 ★</strong>
-                    <span>Average Client Rating</span>
+                    <strong>Monthly</strong>
+                    <span>Reporting</span>
                 </div>
             </div>
-        </div>
-    </div>
-</section>
-
-{{-- ═══════════════════════════════════════════════════ TRUST LOGOS ══ --}}
-<section class="trust-section">
-    <div class="container">
-        <p class="trust-label">Trusted by growing businesses across industries</p>
-        <div class="trust-logos">
-            <div class="trust-logo"><span>TechStartup<em>Co</em></span></div>
-            <div class="trust-logo"><span>Retail<em>Hub</em></span></div>
-            <div class="trust-logo"><span>Health<em>Plus</em></span></div>
-            <div class="trust-logo"><span>Edu<em>Spark</em></span></div>
-            <div class="trust-logo"><span>FinServe<em>Pro</em></span></div>
-            <div class="trust-logo"><span>Realty<em>One</em></span></div>
-        </div>
-        <div class="trust-badges">
-            <span class="trust-badge"><i class="fab fa-google"></i> Google Partner</span>
-            <span class="trust-badge"><i class="fab fa-meta"></i> Meta Business Partner</span>
-            <span class="trust-badge"><i class="fas fa-shield-halved"></i> ISO 27001 Compliant</span>
-            <span class="trust-badge"><i class="fas fa-award"></i> Top Rated Agency 2024</span>
         </div>
     </div>
 </section>
@@ -85,8 +65,8 @@
     <div class="container">
         <div class="section-header" data-aos="fade-up">
             <span class="section-label">What We Do</span>
-            <h2>End-to-End Digital Marketing Services</h2>
-            <p>We offer a complete suite of digital marketing services, each backed by strategy, data, and transparent reporting.</p>
+            <h2>End-to-End Digital Marketing & Development Services</h2>
+            <p>We offer a complete suite of digital marketing, web development, mobile app, and AI services, each backed by strategy, data, and transparent reporting.</p>
         </div>
 
         <div class="services-grid">
@@ -98,6 +78,8 @@
                 ['icon'=>'fas fa-pen-nib','color'=>'#FFB347','title'=>'Content Marketing','desc'=>'SEO-optimised blog posts, whitepapers, case studies, and video scripts that build authority and generate inbound leads.','link'=>route('page.services').'#content'],
                 ['icon'=>'fas fa-envelope-open-text','color'=>'#4FC3F7','title'=>'Email Marketing','desc'=>'Automated email sequences, newsletters, and drip campaigns designed to nurture leads and retain existing customers.','link'=>route('page.services').'#email'],
                 ['icon'=>'fas fa-code','color'=>'#CE93D8','title'=>'Web Design & Development','desc'=>'Fast, mobile-first websites optimised for conversion. From landing pages to full e-commerce stores built on proven platforms.','link'=>route('page.services').'#web'],
+                ['icon'=>'fas fa-mobile-screen-button','color'=>'#12B5CB','title'=>'iOS & Android App Development','desc'=>'Native and cross-platform mobile apps designed for smooth user experiences, secure sign-in flows, push notifications, and scalable backend integrations.','link'=>route('page.services').'#apps'],
+                ['icon'=>'fas fa-wand-magic-sparkles','color'=>'#F97316','title'=>'AI Solutions & Automation','desc'=>'Custom AI workflows, content assistants, lead triage automations, and smart internal tools that help your team move faster with less manual work.','link'=>route('page.services').'#ai'],
             ];
             @endphp
 
@@ -121,7 +103,7 @@
         <div class="why-grid">
             <div class="why-content" data-aos="fade-right">
                 <span class="section-label">Why NexusGrow</span>
-                <h2>An Agency That Shows Its Work</h2>
+                <h2>A Marketing & Development Agency That Shows Its Work</h2>
                 <p class="why-intro">Many agencies talk about results. We show you exactly what we're doing, why we're doing it, and what impact it's having — every single month.</p>
 
                 <ul class="why-list">
@@ -315,9 +297,9 @@
         <div class="pricing-grid">
             @php
             $plans = [
-                ['name'=>'Starter','price'=>'₹25,000','period'=>'/month','highlight'=>false,'desc'=>'For small businesses getting started with digital marketing.','features'=>['1 Service Channel','Monthly Reporting','Dedicated Account Manager','CSRF & Secure Forms','Up to ₹50,000 Ad Spend Managed','Email Support'],'cta'=>'Get Started'],
-                ['name'=>'Growth','price'=>'₹55,000','period'=>'/month','highlight'=>true,'desc'=>'For growing businesses wanting multi-channel marketing.','features'=>['3 Service Channels','Bi-Weekly Reporting','Dedicated Account Manager','Content: 4 Blog Posts/Month','Up to ₹2,00,000 Ad Spend Managed','Priority Email & Phone Support'],'cta'=>'Most Popular'],
-                ['name'=>'Scale','price'=>'Custom','period'=>'','highlight'=>false,'desc'=>'For established businesses needing a full-service engagement.','features'=>['All Channels Covered','Weekly Reporting & Reviews','Senior Strategist Assigned','Unlimited Content Production','Unlimited Ad Spend Management','Dedicated Slack Channel'],'cta'=>'Get Custom Quote'],
+                ['name'=>'Starter','price'=>'₹25,000','period'=>'/month','highlight'=>false,'desc'=>'For small businesses getting started with digital marketing.','features'=>['1 service channel','Monthly reporting','Dedicated account manager','Secure contact forms','Up to ₹50,000 ad spend managed','Email support'],'cta'=>'Get Started'],
+                ['name'=>'Growth','price'=>'₹55,000','period'=>'/month','highlight'=>true,'desc'=>'For growing businesses wanting multi-channel marketing.','features'=>['3 service channels','Bi-weekly reporting','Dedicated account manager','4 blog posts per month','Up to ₹2,00,000 ad spend managed','Priority email & phone support'],'cta'=>'Most Popular'],
+                ['name'=>'Scale','price'=>'Custom','period'=>'','highlight'=>false,'desc'=>'For established businesses needing a full-service engagement.','features'=>['All relevant channels','Weekly reporting & reviews','Senior strategist assigned','Content production based on scope','Ad spend management based on scope','Dedicated Slack channel'],'cta'=>'Get Custom Quote'],
             ];
             @endphp
 
@@ -433,15 +415,53 @@
                 <h2>Digital Marketing Tips in Your Inbox</h2>
                 <p>Monthly insights on SEO, paid ads, and growth strategy. No spam, unsubscribe anytime.</p>
             </div>
-            <form class="newsletter-form" id="newsletterForm" novalidate>
+            @if(session('newsletter_success'))
+                <div class="alert alert-success">
+                    <i class="fas fa-check-circle"></i> {{ session('newsletter_success') }}
+                </div>
+            @endif
+
+            @if($errors->any())
+                <div class="alert alert-error">
+                    <i class="fas fa-exclamation-circle"></i>
+                    <ul>
+                        @foreach($errors->all() as $error)
+                            <li>{{ $error }}</li>
+                        @endforeach
+                    </ul>
+                </div>
+            @endif
+
+            <form class="newsletter-form" id="newsletterForm" method="POST" action="{{ route('newsletter.subscribe') }}" novalidate>
                 @csrf
+
+                {{-- Honeypot --}}
+                <input type="text" name="website" class="honeypot-field" tabindex="-1" autocomplete="off">
+
                 <div class="newsletter-input-group">
-                    <input type="email" placeholder="Enter your email address" required aria-label="Email for newsletter">
+                    <input
+                        type="email"
+                        name="email"
+                        value="{{ old('email') }}"
+                        placeholder="Enter your email address"
+                        required
+                        aria-label="Email for newsletter"
+                    >
                     <button type="submit" class="btn btn-primary">Subscribe</button>
                 </div>
+
                 <label class="checkbox-label newsletter-consent">
-                    <input type="checkbox" required>
-                    <span>I agree to receive marketing emails. I can unsubscribe at any time. See <a href="{{ route('page.privacy') }}">Privacy Policy</a>.</span>
+                    <input
+                        type="checkbox"
+                        name="privacy_consent"
+                        value="1"
+                        required
+                        {{ old('privacy_consent') ? 'checked' : '' }}
+                    >
+                    <span>
+                        I agree to receive marketing emails. I can unsubscribe at any time. See
+                        <a href="{{ route('page.privacy') }}">Privacy Policy</a>.
+                    </span>
                 </label>
             </form>
         </div>
@@ -461,7 +481,7 @@
                     <a href="{{ route('contact') }}" class="btn btn-primary btn-lg">
                         <i class="fas fa-phone-volume"></i> Book Free Strategy Call
                     </a>
-                    <a href="mailto:info@nexusgrow.com" class="btn btn-ghost btn-lg">
+                    <a href="mailto:info@printshreeshyam.online" class="btn btn-ghost btn-lg">
                         <i class="fas fa-envelope"></i> Email Us Directly
                     </a>
                 </div>

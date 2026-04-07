@@ -38,7 +38,7 @@
 <p>We may update this Disclaimer at any time. Continued use of our website or services after updates constitutes acceptance of the revised Disclaimer.</p>
 
 <h2>8. Contact</h2>
-<p>Questions about this Disclaimer? Email us at <a href="mailto:info@nexusgrow.com">info@nexusgrow.com</a>.</p>
+<p>Questions about this Disclaimer? Email us at <a href="mailto:info@printshreeshyam.online">info@printshreeshyam.online</a>.</p>
 
 </div></div></section>
 @endsection
